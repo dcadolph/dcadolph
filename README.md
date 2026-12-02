@@ -13,7 +13,7 @@ My enterprise work is proprietary, so none of it appears here. These public proj
 | Project                                                      | Type                    | What it does                                                                                    |
 | :----------------------------------------------------------- | :---------------------- | :---------------------------------------------------------------------------------------------- |
 | **[kibble](https://github.com/dcadolph/kibble)**             | Go CLI, GitHub Action   | Runs your README and docs in a clean container. Its finds are merged in pipx, miller, and xh.   |
-| **[whotoask](https://github.com/dcadolph/whotoask)**         | Go CLI, macOS app       | Answers "who knows about this?" from your team's git, Slack, and Jira, with a reason for each.  |
+| **[whotoask](https://github.com/dcadolph/whotoask)**         | Go CLI, macOS app       | Finds who to ask and where across your team's git, Slack, and Jira, with a reason for each.     |
 | **[moorings](https://github.com/dcadolph/moorings)**         | macOS app, Swift        | Snap, tile, throw, stash and recall every window on any Mac, and pin apps to the edges.         |
 | **[icelos](https://icelos.app)**                             | macOS app               | Converts video and audio between 40 formats on a Mac, using the Apple media engine when it can. |
 | **[sheepdog](https://macsheepdog.com)**                      | macOS app, Swift        | A meeting alarm that escalates until you join, and stops on its own when your mic goes live.    |
