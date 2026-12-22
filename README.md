@@ -13,6 +13,7 @@ My enterprise work is proprietary, so none of it appears here. These public proj
 | Project                                                      | Type                    | What it does                                                                                    |
 | :----------------------------------------------------------- | :---------------------- | :---------------------------------------------------------------------------------------------- |
 | **[kibble](https://github.com/dcadolph/kibble)**             | Go CLI, GitHub Action   | Runs your README and docs in a clean container. Its finds are merged in pipx, miller, and xh.   |
+| **[skua](https://github.com/dcadolph/skua)**                 | macOS app, Swift, Go    | A free weather app that reads the forecast against your calendar, with a seabird named Bonxie.  |
 | **[matboard](https://github.com/dcadolph/matboard)**         | iPhone app, Swift       | A free photo widget that crops around faces, frames each shot in a mat, and tracks nothing.     |
 | **[whotoask](https://github.com/dcadolph/whotoask)**         | Go CLI, macOS app       | Finds who to ask and where across your team's git, Slack, and Jira, with a reason for each.     |
 | **[moorings](https://github.com/dcadolph/moorings)**         | macOS app, Swift        | Snap, tile, throw, stash and recall every window on any Mac, and pin apps to the edges.         |
